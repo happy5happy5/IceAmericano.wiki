@@ -1,4 +1,4 @@
-## 사이드바 목록
+## 목록
 
 - [[Home](https://github.com/happy5happy5/IceAmericano/wiki)](https://github.com/happy5happy5/IceAmericano/wiki)
 - [[Team](https://github.com/happy5happy5/IceAmericano/wiki/Team)](https://github.com/happy5happy5/IceAmericano/wiki/Team)
